@@ -2,6 +2,8 @@ import logging
 import uuid
 import click
 import uvicorn
+# from dotenv import load_dotenv
+# load_dotenv()
 from datetime import datetime
 from typing import List, Optional, Any, Dict, Union, Literal
 
